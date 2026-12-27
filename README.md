@@ -42,7 +42,12 @@ cp -r skills/<skill-name> ~/.workbuddy/skills/
 | 科研 Skills | 16 个科研技能，每个备注作用 | 本库 `skills/` 与 `覆盖矩阵.md` |
 | 科研工作台搭建辅助 | 四层结构、六格模块、更新三档、演进阶段 | `research-workbench-builder` / `research-project-ledger` / `research-experiment-log` / `research-weekly-report` |
 
-## 四、纪律
+## 四、推送到 GitHub
+
+本地仓库已 `git init` 并提交；推送需要 GitHub 写权限。核查表、三种推送方式、链接回填位置与一键脚本说明见 [PUSH.md](PUSH.md)，仓库元信息见 `repo_meta.json`。
+推送成功后运行 `python tools/backfill_feishu_link.py`，会自动把真实链接回填到飞书文档，不伪造地址。
+
+## 五、纪律
 
 - 数据从落盘长出来，不由模型填；数字由脚本算；推断标「待确认」；拍板留给人。
 - 一个项目只认一份状态文件；工作台里的摘要是派生读数，源文件变更后要重新核对。
