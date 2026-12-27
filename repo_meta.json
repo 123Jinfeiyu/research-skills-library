@@ -1,0 +1,16 @@
+{
+  "repo_name": "research-skills-library",
+  "intended_owner": "123Jinfeiyu",
+  "owner_evidence": "本机 /c/Users/admin/cursor_tmp/spider/.git/config 的 origin = https://github.com/123Jinfeiyu/spider.git；GitHub 公开 API /users/123Jinfeiyu 核实账号存在",
+  "owner_confirmed_by_token": false,
+  "repo_exists": false,
+  "repo_exists_checked_by": "GET https://api.github.com/repos/123Jinfeiyu/research-skills-library -> 404",
+  "description": "科研项目辅助 Skills 库：16 个科研技能 + 三层覆盖矩阵，衔接企业培训 Skills 与科研工作台搭建",
+  "topics": ["skills", "research", "workbuddy", "knowledge-management", "electromagnetics", "analog-ic", "prompt-engineering"],
+  "default_branch": "main",
+  "visibility": "public",
+  "feishu_doc": "https://pcn72vsmvjs3.feishu.cn/docx/SkoRdJ2Znoqr64xjfXncOcz3nD8",
+  "feishu_sheet": "https://pcn72vsmvjs3.feishu.cn/sheets/S5JssXo40hJatFtt0UbcHriJnwK",
+  "push_script": "tools/push_to_github.py",
+  "backfill_script": "tools/backfill_feishu_link.py"
+}
