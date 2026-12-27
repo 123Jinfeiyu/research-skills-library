@@ -1,6 +1,12 @@
 # 推送到 GitHub 与回填飞书链接
 
-本仓库已在本地 `git init` 并提交，但**推送需要 GitHub 写权限**。本机核查结果：
+## 当前状态：已完成 ✅
+
+GitHub 连接器已授权，`123Jinfeiyu/research-skills-library` 已创建并推送（`main` 分支、3 次提交、27 个文件），真实链接 **https://github.com/123Jinfeiyu/research-skills-library** 已回填飞书文档 `SkoRdJ2Znoqr64xjfXncOcz3nD8` 的卷首高亮块、第一章交付清单、第六章表格与第八章缺口记录。下方保留当时的排查记录与可重跑流程。
+
+---
+
+推送前本仓库已在本地 `git init` 并提交，但**推送需要 GitHub 写权限**。当时的核查结果：
 
 | 检查项 | 结果 |
 |---|---|

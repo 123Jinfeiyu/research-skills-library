@@ -44,8 +44,8 @@ cp -r skills/<skill-name> ~/.workbuddy/skills/
 
 ## 四、推送到 GitHub
 
-本地仓库已 `git init` 并提交；推送需要 GitHub 写权限。核查表、三种推送方式、链接回填位置与一键脚本说明见 [PUSH.md](PUSH.md)，仓库元信息见 `repo_meta.json`。
-推送成功后运行 `python tools/backfill_feishu_link.py`，会自动把真实链接回填到飞书文档，不伪造地址。
+已推送至 **https://github.com/123Jinfeiyu/research-skills-library**（main 分支），真实链接也已回填飞书文档。
+核查表、三种推送方式、链接回填位置与一键脚本说明见 [PUSH.md](PUSH.md)，仓库元信息见 `repo_meta.json`；后续重跑用 `tools/push_to_github.py` 与 `tools/backfill_feishu_link.py`。
 
 ## 五、纪律
 
